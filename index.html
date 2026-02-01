@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九星気学・宿曜占星術 | 運命の導き</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+    <header class="text-center fade-in">
+        <div class="container">
+            <h1>九星気学・宿曜占星術</h1>
+            <p class="subtitle">あなたの運命と未来を、ポジティブに導きます</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Form Section -->
+        <section class="input-section fade-in">
+            <div class="container">
+                <div class="input-card">
+                    <form>
+                        <div class="form-group">
+                            <label for="birthdate">生年月日を入力してください</label>
+                            <input type="date" id="birthdate" required>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="submit-btn">鑑定する</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section class="result-section">
+            <div class="container">
+                <h2 class="result-title fade-in">あなたの鑑定結果</h2>
+
+                <!-- Kyusei -->
+                <div class="result-card fade-in">
+                    <h3>九星気学</h3>
+                    <div id="kyusei-name" class="star-name"></div>
+                    <p id="kyusei-desc" class="fortune-text"></p>
+
+                    <div class="detail-box">
+                        <h4>【性格】</h4>
+                        <p id="kyusei-character"></p>
+                    </div>
+                    <div class="detail-box">
+                        <h4>【適職】</h4>
+                        <p id="kyusei-job"></p>
+                    </div>
+                </div>
+
+                <!-- Sukuyo -->
+                <div class="result-card fade-in">
+                    <h3>宿曜占星術</h3>
+                    <div id="sukuyo-name" class="inn-name"></div>
+                    <p id="sukuyo-desc" class="fortune-text"></p>
+
+                    <h4 style="margin-top:40px; color:var(--deep-blue);">今後1年の運気の波</h4>
+                    <p style="font-size:0.9rem; margin-bottom:10px;">(高いほど幸運期です)</p>
+                    <div id="luck-graph" class="luck-wave">
+                        <!-- Bars injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LP Section -->
+        <section class="lp-section">
+            <div class="container">
+
+                <!-- Introduction -->
+                <div class="lp-block fade-in">
+                    <h2 class="lp-heading">年に二度の大祓で、<br>心身を浄め運気を整えましょう</h2>
+                    <p class="lp-paragraph">
+                        日本には、年に二度「大祓（おおはらえ）」という重要な神事があります。<br>
+                        6月の「夏越の祓（なごしのはらえ）」と、12月の「年越の祓（としこしのはらえ）」です。
+                    </p>
+                    <p class="lp-paragraph">
+                        いずれも、日々の暮らしで知らず知らずのうちに積もった罪や穢れを祓い、<br>
+                        清らかな自分に立ち返ることで、新たな半年・一年を気持ちよく迎えるための節目とされています。
+                    </p>
+                    <div class="highlight text-center">
+                        <p style="font-weight:700; font-size:1.2rem;">この機会に、あなたを見守る「産土神さま」「氏神さま」を知り、<br>神様とのご縁を深めてみませんか。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- What is Oharae -->
+                <div class="lp-block fade-in">
+                    <h2 class="lp-heading">大祓とは</h2>
+                    <p class="lp-paragraph">
+                        大祓は、日々の中で無意識に背負ってしまう罪や過ち、災厄の原因となる穢れを、<br>
+                        半年に一度の節目に祓い清める、日本古来の浄化儀礼です。
+                    </p>
+                    <p class="lp-paragraph">
+                        その起源は、神話に登場する伊弉諾尊（いざなぎのみこと）が黄泉の国から戻った際に行った禊祓にあり、<br>
+                        宮中や神社でも長年にわたり受け継がれてきた伝統ある神事です。
+                    </p>
+                </div>
+
+                <!-- Finding Your Kami -->
+                <div class="lp-block fade-in">
+                    <h2 class="lp-heading">あなたの神様をお調べいたします</h2>
+                    <dl class="kami-list">
+                        <dt>【産土神さま】</dt>
+                        <dd>あなたが生まれた土地の守護神で、生まれる前から死後に至るまで魂を見守り続けてくださる神様です。</dd>
+
+                        <dt>【氏神さま】</dt>
+                        <dd>あなたが今住んでいる地域の守護神で、日常の暮らしの中で身近に見守ってくださる存在です。</dd>
+                    </dl>
+                    <p class="lp-paragraph text-center" style="font-weight:500;">
+                        神様は、あなたが参拝してくださることをとても喜ばれ、<br>
+                        運やご縁を運んでくださると伝えられています。
+                    </p>
+                </div>
+
+                <!-- Recommendation -->
+                <div class="lp-block fade-in">
+                    <h2 class="lp-heading">このような方におすすめです</h2>
+                    <ul style="list-style:none; text-align:center; line-height:2.5;">
+                        <li>✨ 運気を切り替えたいと感じている</li>
+                        <li>✨ 生活の流れをスムーズにしたい</li>
+                        <li>✨ 願いを叶える力を得たい</li>
+                        <li>✨ 神様とのつながりを強めたい</li>
+                    </ul>
+                </div>
+
+                <!-- Testimonial -->
+                <div class="lp-block fade-in">
+                    <div class="testimonial">
+                        <p>「私自身、産土神さまを知ってから仕事で大きなご縁をいただき、インフルエンサーとして活躍できるようになりました。」</p>
+                    </div>
+                </div>
+
+                <!-- Service Details -->
+                <div class="lp-block fade-in">
+                    <h2 class="lp-heading">鑑定内容</h2>
+                    <ul style="list-style:none; text-align:center; font-size:1.1rem; line-height:2;">
+                        <li>あなたの産土神さま</li>
+                        <li>あなたの氏神さま</li>
+                    </ul>
+                    <div
+                        style="background:#f9f9f9; padding:20px; text-align:center; margin-top:20px; border-radius:8px;">
+                        <p class="gold-text" style="font-weight:700;">現在は特別に以下も含まれます</p>
+                        <ul style="list-style:none; margin-top:10px;">
+                            <li>・今お参りすると良い神社・神様のご案内</li>
+                            <li>・願望成就の祈願（あなたと神様とのご縁を深めます）</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Price and CTA -->
+                <div class="lp-block fade-in">
+                    <h2 class="lp-heading">ご案内と料金について</h2>
+                    <p class="lp-paragraph text-center">
+                        鑑定には約1週間ほどお時間を頂戴します。<br>
+                        お急ぎの方はメッセージにてご相談ください。
+                    </p>
+
+                    <div class="price-box">
+                        <div class="price-strike">通常価格：15,000円</div>
+                        <div class="limited">今だけ限定3名様</div>
+                        <div class="price-final">11,000円</div>
+                        <p style="font-size:0.8rem; margin-top:10px;">※以後、価格の改定を予定しております。ご了承ください</p>
+                    </div>
+
+                    <div class="text-center" style="margin-top:60px;">
+                        <p style="font-weight:700; font-size:1.2rem; margin-bottom:20px;">自分だけの神様を知ることで、開運の扉が開きます</p>
+                        <p>
+                            6月と12月──<br>
+                            年に二度の浄化の節目に、あなたの魂を見守る神様とのご縁を深めましょう。<br><br>
+                            心身を清め、神様からの応援を受けながら、<br>
+                            運の流れに乗って、より良い未来へと歩み出していただければ幸いです。
+                        </p>
+
+                        <a href="https://coconala.com/services/1772149?ref=talkroom" class="cta-btn"
+                            target="_blank">鑑定はこちら</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Fortune Telling & Purification. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
